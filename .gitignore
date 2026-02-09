@@ -1,0 +1,34 @@
+# IDE - Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+
+# Android Specific
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.bundle/
+*.ap_
+*.apk
+*.dex
+
+# Gradle
+.gradle/
+/buildSrc/build
+/gradleBuild/
+
+# Kotlin
+/lib/
+*.kotlincache
+/kotlin_bin
+
+# System / OS
+.DS_Store
+Thumbs.db
+
+# User-specific
+/local.properties
